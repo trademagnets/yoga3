@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Yoga Essence | Ashtanga & Prenatal Yoga Jammu</title>
+  <!-- SEO meta -->
+  <meta name="description" content="Yoga Essence in Jammu: 8+ years expert Ashtanga, prenatal & postnatal yoga. Free first class. Book now with Palvi Gulati.">
+  <!-- Google Fonts & Tailwind -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <!-- Custom styles -->
+  <style>
+    * { font-family: 'Inter', sans-serif; }
+    h1, h2, h3, .display-font { font-family: 'Playfair Display', serif; }
+    body { background-color: #faf7f2; color: #3c2f2f; } /* sand/earthy */
+    .accent-bg { background-color: #d97c5a; } /* terracotta accent */
+    .accent-text { color: #d97c5a; }
+    .accent-border { border-color: #d97c5a; }
+    .hover-lift:hover { transform: translateY(-4px); box-shadow: 0 20px 25px -5px rgba(0,0,0,0.1), 0 10px 10px -5px rgba(0,0,0,0.04); }
+    .transition-300 { transition: all 0.3s ease; }
+    .sticky-nav { backdrop-filter: blur(8px); background-color: rgba(250, 247, 242, 0.85); }
+    .fade-in-section { opacity: 0; transform: translateY(20px); transition: opacity 0.6s ease-out, transform 0.6s ease-out; }
+    .fade-in-section.visible { opacity: 1; transform: translateY(0); }
+    .instagram-grid img { transition: transform 0.3s; }
+    .instagram-grid img:hover { transform: scale(1.05); }
+    .mobile-sticky-cta { display: none; }
+    @media (max-width: 640px) {
+      .mobile-sticky-cta { display: flex; }
+    }
+  </style>
+</head>
+<body class="antialiased">
+
+  <!-- Sticky Mobile CTA Bar -->
+  <div class="mobile-sticky-cta fixed bottom-0 left-0 w-full bg-stone-800 text-white py-3 px-4 justify-between items-center z-50">
+    <span class="text-sm font-medium">✨ First class free</span>
+    <a href="#book" class="bg-[#d97c5a] hover:bg-[#c06b4a] px-5 py-2 rounded-full text-sm font-semibold transition">Book Now</a>
+  </div>
+
+  <!-- Navigation -->
+  <nav class="sticky top-0 z-40 sticky-nav border-b border-stone-200/70">
+    <div class="container mx-auto px-4 sm:px-6 lg:px-8 flex justify-between items-center h-16">
+      <!-- Logo -->
+      <a href="#" class="text-2xl font-bold display-font text-stone-800">Yoga Essence</a>
+      <!-- Desktop Nav -->
+      <div class="hidden md:flex items-center space-x-8 text-sm font-medium">
+        <a href="#classes" class="hover:text-[#d97c5a] transition">Classes</a>
+        <a href="#instructors" class="hover:text-[#d97c5a] transition">Instructors</a>
+        <a href="#pricing" class="hover:text-[#d97c5a] transition">Pricing</a>
+        <a href="#about" class="hover:text-[#d97c5a] transition">About</a>
+        <a href="#contact" class="hover:text-[#d97c5a] transition">Contact</a>
+      </div>
+      <!-- CTA -->
+      <a href="#book" class="hidden md:inline-block bg-[#d97c5a] text-white px-5 py-2 rounded-full text-sm font-semibold hover:scale-105 transition shadow-md">Book a Free Class</a>
+      <!-- Mobile Hamburger (simplified) -->
+      <div class="md:hidden">
+        <button id="menuBtn" class="text-stone-700 text-2xl"><i class="fas fa-bars"></i></button>
+      </div>
+    </div>
+    <!-- Mobile Menu (hidden by default) -->
+    <div id="mobileMenu" class="hidden md:hidden bg-stone-50 px-4 pb-4">
+      <a href="#classes" class="block py-2 hover:text-[#d97c5a]">Classes</a>
+      <a href="#instructors" class="block py-2 hover:text-[#d97c5a]">Instructors</a>
+      <a href="#pricing" class="block py-2 hover:text-[#d97c5a]">Pricing</a>
+      <a href="#about" class="block py-2 hover:text-[#d97c5a]">About</a>
+      <a href="#contact" class="block py-2 hover:text-[#d97c5a]">Contact</a>
+      <a href="#book" class="block mt-2 bg-[#d97c5a] text-white px-4 py-2 rounded-full text-center">Book Free Class</a>
+    </div>
+  </nav>
+
+  <!-- Hero Section (full screen with image) -->
+  <section class="relative h-screen flex items-center justify-center" style="background-image: url('https://images.unsplash.com/photo-1545205597-3d9d02c29597?q=80&w=2070&auto=format&fit=crop'); background-size: cover; background-position: center;">
+    <div class="absolute inset-0 bg-black/30"></div>
+    <div class="relative z-10 text-center text-white px-4 max-w-4xl mx-auto">
+      <h1 class="display-font text-5xl md:text-7xl font-bold mb-4">Find Your Peace. Move Your Body.</h1>
+      <p class="text-xl md:text-2xl mb-8 font-light">Ashtanga, Prenatal & Postnatal Yoga in Jammu. All bodies welcome.</p>
+      <div class="flex flex-col sm:flex-row justify-center gap-4">
+        <a href="#book" class="bg-[#d97c5a] hover:bg-[#c06b4a] text-white px-8 py-4 rounded-full text-lg font-semibold transition shadow-lg">Book Your Free First Class</a>
+        <a href="#schedule" class="bg-transparent border-2 border-white hover:bg-white/10 text-white px-8 py-4 rounded-full text-lg font-semibold transition">View Class Schedule</a>
+      </div>
+      <!-- Trust badges -->
+      <div class="mt-12 flex flex-wrap justify-center gap-8 text-sm font-medium">
+        <span>⭐ 200+ Happy Students</span>
+        <span>🌸 8+ Years Experience</span>
+        <span>🧘 10+ Class Types</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Social Proof Bar -->
+  <div class="bg-stone-200/50 py-4 border-y border-stone-300">
+    <div class="container mx-auto px-4 flex flex-wrap justify-center items-center gap-8 text-stone-700 font-medium">
+      <span class="flex items-center gap-2"><i class="fas fa-star text-amber-500"></i> 4.9 ★ (120 reviews)</span>
+      <span class="flex items-center gap-2"><i class="fas fa-calendar-check text-[#d97c5a]"></i> Est. 2016</span>
+      <span class="flex items-center gap-2"><i class="fas fa-users text-[#d97c5a]"></i> 500+ students</span>
+      <span class="flex items-center gap-2"><i class="fas fa-certificate text-[#d97c5a]"></i> Certified Prenatal</span>
+    </div>
+  </div>
+
+  <!-- Value Props -->
+  <section class="py-20 container mx-auto px-4 fade-in-section" id="values">
+    <h2 class="display-font text-4xl font-bold text-center mb-16">Why choose Yoga Essence</h2>
+    <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+      <div class="text-center p-6 rounded-2xl bg-white/50 backdrop-blur-sm shadow-sm">
+        <div class="text-5xl mb-4">🌿</div>
+        <h3 class="text-xl font-semibold mb-2">All Levels Welcome</h3>
+        <p class="text-stone-600">From first-timers to advanced, we adapt to you.</p>
+      </div>
+      <div class="text-center p-6 rounded-2xl bg-white/50 backdrop-blur-sm shadow-sm">
+        <div class="text-5xl mb-4">🧘</div>
+        <h3 class="text-xl font-semibold mb-2">Expert Instructor</h3>
+        <p class="text-stone-600">8+ years, certified in Ashtanga & prenatal.</p>
+      </div>
+      <div class="text-center p-6 rounded-2xl bg-white/50 backdrop-blur-sm shadow-sm">
+        <div class="text-5xl mb-4">📅</div>
+        <h3 class="text-xl font-semibold mb-2">Flexible Scheduling</h3>
+        <p class="text-stone-600">Morning, evening & weekend classes.</p>
+      </div>
+      <div class="text-center p-6 rounded-2xl bg-white/50 backdrop-blur-sm shadow-sm">
+        <div class="text-5xl mb-4">💳</div>
+        <h3 class="text-xl font-semibold mb-2">No Lock-in</h3>
+        <p class="text-stone-600">Month-to-month, cancel anytime.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Full Classes Section (replacing highlight) -->
+  <section class="py-16 bg-stone-100/70 fade-in-section" id="classes">
+    <div class="container mx-auto px-4">
+      <h2 class="display-font text-4xl font-bold text-center mb-4">Our Classes</h2>
+      <p class="text-center text-stone-600 max-w-2xl mx-auto mb-12">Specialized yoga for every stage of life – from dynamic Ashtanga to gentle prenatal.</p>
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <!-- Ashtanga -->
+        <div class="bg-white rounded-2xl overflow-hidden shadow-md hover-lift transition-300">
+          <img src="https://images.unsplash.com/photo-1588286840104-8957b019727f?q=80&w=2070&auto=format&fit=crop" alt="Ashtanga" class="w-full h-56 object-cover">
+          <div class="p-6">
+            <div class="flex justify-between items-center mb-2"><h3 class="text-2xl font-semibold">Ashtanga</h3><span class="bg-stone-200 text-sm px-3 py-1 rounded-full">Advanced</span></div>
+            <p class="text-stone-600 mb-4">Dynamic, structured sequence to build strength and focus. Led by Palvi.</p>
+            <a href="#" class="text-[#d97c5a] font-medium hover:underline">Learn more →</a>
+          </div>
+        </div>
+        <!-- Prenatal -->
+        <div class="bg-white rounded-2xl overflow-hidden shadow-md hover-lift transition-300">
+          <img src="https://images.unsplash.com/photo-1518611012118-696072013579?q=80&w=2070&auto=format&fit=crop" alt="Prenatal" class="w-full h-56 object-cover">
+          <div class="p-6">
+            <div class="flex justify-between items-center mb-2"><h3 class="text-2xl font-semibold">Prenatal Yoga</h3><span class="bg-stone-200 text-sm px-3 py-1 rounded-full">Gentle</span></div>
+            <p class="text-stone-600 mb-4">Safe practices for pregnancy, easing discomfort and preparing for birth.</p>
+            <a href="#" class="text-[#d97c5a] font-medium hover:underline">Learn more →</a>
+          </div>
+        </div>
+        <!-- Postnatal -->
+        <div class="bg-white rounded-2xl overflow-hidden shadow-md hover-lift transition-300">
+          <img src="https://images.unsplash.com/photo-1575052814086-f385e2e2ad1b?q=80&w=2070&auto=format&fit=crop" alt="Postnatal" class="w-full h-56 object-cover">
+          <div class="p-6">
+            <div class="flex justify-between items-center mb-2"><h3 class="text-2xl font-semibold">Postnatal</h3><span class="bg-stone-200 text-sm px-3 py-1 rounded-full">All levels</span></div>
+            <p class="text-stone-600 mb-4">Reclaim strength and bond with baby. Post-recovery focus.</p>
+            <a href="#" class="text-[#d97c5a] font-medium hover:underline">Learn more →</a>
+          </div>
+        </div>
+        <!-- Hatha / Yin can be added, but keep three core -->
+      </div>
+      <div class="text-center mt-12">
+        <a href="#schedule" class="inline-block border-2 border-[#d97c5a] text-[#d97c5a] hover:bg-[#d97c5a] hover:text-white px-8 py-3 rounded-full font-semibold transition">View Full Schedule & Book</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Instructor Spotlight (full team = Palvi) -->
+  <section class="py-20 container mx-auto px-4 fade-in-section" id="instructors">
+    <h2 class="display-font text-4xl font-bold text-center mb-12">Meet Your Guide</h2>
+    <div class="max-w-4xl mx-auto bg-white/70 rounded-3xl p-8 shadow-lg flex flex-col md:flex-row items-center gap-8">
+      <div class="w-48 h-48 rounded-full overflow-hidden border-4 border-[#d97c5a]/30 flex-shrink-0">
+        <img src="https://images.unsplash.com/photo-1571747939552-95b427a3dcf7?q=80&w=1974&auto=format&fit=crop" alt="Palvi Gulati" class="w-full h-full object-cover">
+      </div>
+      <div>
+        <h3 class="text-3xl font-bold display-font">Palvi Gulati</h3>
+        <p class="text-[#d97c5a] font-medium mb-2">E-RYT 500, Prenatal & Postnatal Specialist</p>
+        <p class="text-stone-700 mb-4">8+ years guiding students in Jammu. Certified in Ashtanga, prenatal, and postnatal yoga. I help women and individuals of all levels build strength, flexibility, and inner peace through safe, mindful practice.</p>
+        <div class="flex gap-4">
+          <span class="bg-stone-100 px-3 py-1 rounded-full text-sm">🧘 Ashtanga</span>
+          <span class="bg-stone-100 px-3 py-1 rounded-full text-sm">🤰 Prenatal</span>
+          <span class="bg-stone-100 px-3 py-1 rounded-full text-sm">👶 Postnatal</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section class="py-20 bg-stone-100/70 fade-in-section">
+    <div class="container mx-auto px-4">
+      <h2 class="display-font text-4xl font-bold text-center mb-16">Student Love</h2>
+      <div class="grid md:grid-cols-3 gap-8">
+        <div class="bg-white p-6 rounded-2xl shadow-sm">
+          <div class="text-amber-400 mb-2">★★★★★</div>
+          <p class="italic text-stone-700">"Palvi's prenatal classes kept me active and calm throughout my pregnancy. Highly recommend!"</p>
+          <div class="mt-4 font-semibold">— Anjali Sharma</div>
+        </div>
+        <div class="bg-white p-6 rounded-2xl shadow-sm">
+          <div class="text-amber-400 mb-2">★★★★★</div>
+          <p class="italic text-stone-700">"After postnatal, I regained my core strength so quickly. The studio feels like a sanctuary."</p>
+          <div class="mt-4 font-semibold">— Neha Gupta</div>
+        </div>
+        <div class="bg-white p-6 rounded-2xl shadow-sm">
+          <div class="text-amber-400 mb-2">★★★★★</div>
+          <p class="italic text-stone-700">"As a beginner, I was nervous but Palvi made me feel at home. Ashtanga is now my favorite."</p>
+          <div class="mt-4 font-semibold">— Rohan Verma</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Schedule Preview -->
+  <section class="py-20 container mx-auto px-4 fade-in-section" id="schedule">
+    <h2 class="display-font text-4xl font-bold text-center mb-8">Weekly Schedule</h2>
+    <div class="max-w-3xl mx-auto bg-white p-8 rounded-3xl shadow-md">
+      <div class="grid grid-cols-1 gap-4">
+        <div class="flex justify-between py-2 border-b"><span class="font-medium">Mon</span><span>7:00 AM Ashtanga | 9:30 AM Prenatal | 5:30 PM Hatha</span></div>
+        <div class="flex justify-between py-2 border-b"><span class="font-medium">Tue</span><span>8:00 AM Vinyasa | 10:00 AM Postnatal | 6:00 PM Yin</span></div>
+        <div class="flex justify-between py-2 border-b"><span class="font-medium">Wed</span><span>7:00 AM Ashtanga | 9:30 AM Prenatal | 5:30 PM Hatha</span></div>
+        <div class="flex justify-between py-2 border-b"><span class="font-medium">Thu</span><span>8:00 AM Vinyasa | 10:00 AM Postnatal | 6:00 PM Yin</span></div>
+        <div class="flex justify-between py-2 border-b"><span class="font-medium">Fri</span><span>7:00 AM Ashtanga | 9:30 AM Prenatal | 4:00 PM Gentle</span></div>
+        <div class="flex justify-between py-2 border-b"><span class="font-medium">Sat</span><span>8:00 AM Community Flow | 10:00 AM Weekend Prenatal</span></div>
+        <div class="flex justify-between py-2"><span class="font-medium">Sun</span><span>Rest / Private sessions by appointment</span></div>
+      </div>
+      <div class="mt-8 text-center">
+        <a href="#" class="bg-[#d97c5a] text-white px-8 py-3 rounded-full font-semibold hover:bg-[#c06b4a]">Book a Spot</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pricing Section -->
+  <section class="py-20 bg-stone-100/70 fade-in-section" id="pricing">
+    <div class="container mx-auto px-4">
+      <h2 class="display-font text-4xl font-bold text-center mb-4">Investment in You</h2>
+      <p class="text-center text-stone-600 mb-12">No contracts. Cancel anytime.</p>
+      <div class="grid md:grid-cols-3 gap-8 max-w-5xl mx-auto">
+        <!-- Drop-in -->
+        <div class="bg-white p-8 rounded-3xl shadow-sm hover-lift transition-300">
+          <h3 class="text-2xl font-bold mb-2">Drop-in</h3>
+          <p class="text-4xl font-bold text-[#d97c5a] mb-4">₹600<span class="text-base font-normal text-stone-500">/class</span></p>
+          <ul class="space-y-3 text-stone-600 mb-6">
+            <li><i class="fas fa-check text-green-600 mr-2"></i>Single class</li>
+            <li><i class="fas fa-check text-green-600 mr-2"></i>All levels</li>
+            <li><i class="fas fa-check text-green-600 mr-2"></i>Valid 1 month</li>
+          </ul>
+          <a href="#" class="block text-center border-2 border-[#d97c5a] text-[#d97c5a] hover:bg-[#d97c5a] hover:text-white py-2 rounded-full font-semibold">Get Started</a>
+        </div>
+        <!-- Monthly Unlimited (popular) -->
+        <div class="bg-white p-8 rounded-3xl shadow-lg border-2 border-[#d97c5a] relative transform scale-105">
+          <span class="absolute top-0 right-0 bg-[#d97c5a] text-white text-xs px-3 py-1 rounded-bl-xl rounded-tr-xl">Most Popular</span>
+          <h3 class="text-2xl font-bold mb-2">Monthly Unlimited</h3>
+          <p class="text-4xl font-bold text-[#d97c5a] mb-4">₹3,500<span class="text-base font-normal text-stone-500">/mo</span></p>
+          <ul class="space-y-3 text-stone-600 mb-6">
+            <li><i class="fas fa-check text-green-600 mr-2"></i>Unlimited classes</li>
+            <li><i class="fas fa-check text-green-600 mr-2"></i>All class types</li>
+            <li><i class="fas fa-check text-green-600 mr-2"></i>Cancel anytime</li>
+          </ul>
+          <a href="#" class="block text-center bg-[#d97c5a] text-white py-2 rounded-full font-semibold hover:bg-[#c06b4a]">Get Started</a>
+        </div>
+        <!-- Annual -->
+        <div class="bg-white p-8 rounded-3xl shadow-sm hover-lift transition-300">
+          <h3 class="text-2xl font-bold mb-2">Annual</h3>
+          <p class="text-4xl font-bold text-[#d97c5a] mb-4">₹25,000<span class="text-base font-normal text-stone-500">/yr</span></p>
+          <ul class="space-y-3 text-stone-600 mb-6">
+            <li><i class="fas fa-check text-green-600 mr-2"></i>Best value (₹2,080/mo)</li>
+            <li><i class="fas fa-check text-green-600 mr-2"></i>Unlimited + 2 private sessions</li>
+            <li><i class="fas fa-check text-green-600 mr-2"></i>Priority booking</li>
+          </ul>
+          <a href="#" class="block text-center border-2 border-[#d97c5a] text-[#d97c5a] hover:bg-[#d97c5a] hover:text-white py-2 rounded-full font-semibold">Get Started</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="py-20 container mx-auto px-4 fade-in-section" id="about">
+    <div class="max-w-4xl mx-auto bg-white/70 p-8 md:p-12 rounded-3xl shadow-md">
+      <h2 class="display-font text-4xl font-bold mb-6">My Story</h2>
+      <p class="text-lg text-stone-700 mb-4">I'm Palvi Gulati, a certified Ashtanga, prenatal, and postnatal yoga teacher based in Jammu. For the past eight years, I've been running Yoga Essence, helping people improve physical health, mental well‑being, and overall lifestyle through yoga.</p>
+      <p class="text-lg text-stone-700 mb-4">I specialize in supporting women during pregnancy and postnatal recovery with safe, effective practices, while also guiding students of all levels to build strength, flexibility, and mindfulness in their daily lives.</p>
+      <p class="text-lg text-stone-700">Yoga Essence is more than a studio — it's a community where everyone belongs. 🌿🧘‍♀️</p>
+    </div>
+  </section>
+
+  <!-- Contact & Map Section -->
+  <section class="py-20 bg-stone-100/70 fade-in-section" id="contact">
+    <div class="container mx-auto px-4">
+      <h2 class="display-font text-4xl font-bold text-center mb-16">Come Visit Us</h2>
+      <div class="grid lg:grid-cols-2 gap-12">
+        <!-- Contact details & form -->
+        <div>
+          <div class="bg-white p-8 rounded-3xl shadow-sm mb-8">
+            <h3 class="text-2xl font-semibold mb-4">Studio location</h3>
+            <p class="flex items-start gap-3"><i class="fas fa-map-pin text-[#d97c5a] mt-1"></i> Hno. 84 sec-1 Trikuta nagar, near SBI bank, Jammu - 180020</p>
+            <p class="flex items-center gap-3 mt-3"><i class="fas fa-phone text-[#d97c5a]"></i> <a href="tel:+917006647404">+91 70066 47404</a></p>
+            <p class="flex items-center gap-3 mt-3"><i class="fab fa-whatsapp text-[#d97c5a]"></i> <a href="https://wa.me/917006647404" target="_blank">+91 70066 47404 (WhatsApp)</a></p>
+            <p class="flex items-center gap-3 mt-3"><i class="far fa-clock text-[#d97c5a]"></i> Mon–Sat 7:00 AM – 8:00 PM, Sun by appointment</p>
+          </div>
+          <!-- Quick contact form -->
+          <form class="bg-white p-8 rounded-3xl shadow-sm">
+            <h3 class="text-2xl font-semibold mb-6">Send a message</h3>
+            <input type="text" placeholder="Your name" class="w-full p-3 border border-stone-300 rounded-xl mb-4">
+            <input type="email" placeholder="Email" class="w-full p-3 border border-stone-300 rounded-xl mb-4">
+            <textarea rows="4" placeholder="How can we help?" class="w-full p-3 border border-stone-300 rounded-xl mb-4"></textarea>
+            <button class="bg-[#d97c5a] hover:bg-[#c06b4a] text-white px-8 py-3 rounded-full font-semibold w-full">Send</button>
+          </form>
+        </div>
+        <!-- Google Map embed (using address) -->
+        <div class="h-96 lg:h-auto rounded-3xl overflow-hidden shadow-lg">
+          <iframe class="w-full h-full" frameborder="0" style="border:0" referrerpolicy="no-referrer-when-downgrade" 
+            src="https://www.google.com/maps/embed/v1/place?key=AIzaSyBFw0Qbyq9zTFTd-tUY6dZWTgaQzuU17R8&q=Hno.+84+sec-1+Trikuta+nagar+near+SBI+bank+Jammu+180020" 
+            allowfullscreen>
+          </iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Instagram Feed (placeholder) -->
+  <section class="py-20 container mx-auto px-4 fade-in-section">
+    <h2 class="display-font text-4xl font-bold text-center mb-4">Join Our Community @yogaessence_jammu</h2>
+    <div class="instagram-grid grid grid-cols-3 md:grid-cols-6 gap-2 mt-8">
+      <img src="https://images.unsplash.com/photo-1552196563-55cd4e45efb3?w=300&h=300&fit=crop" class="w-full h-40 object-cover rounded-lg">
+      <img src="https://images.unsplash.com/photo-1593814681464-eef5ac2a9bb9?w=300&h=300&fit=crop" class="w-full h-40 object-cover rounded-lg">
+      <img src="https://images.unsplash.com/photo-1588286840104-8957b019727f?w=300&h=300&fit=crop" class="w-full h-40 object-cover rounded-lg">
+      <img src="https://images.unsplash.com/photo-1518611012118-696072013579?w=300&h=300&fit=crop" class="w-full h-40 object-cover rounded-lg">
+      <img src="https://images.unsplash.com/photo-1575052814086-f385e2e2ad1b?w=300&h=300&fit=crop" class="w-full h-40 object-cover rounded-lg">
+      <img src="https://images.unsplash.com/photo-1545205597-3d9d02c29597?w=300&h=300&fit=crop" class="w-full h-40 object-cover rounded-lg">
+    </div>
+    <div class="text-center mt-8">
+      <a href="#" class="inline-block bg-[#d97c5a] text-white px-8 py-3 rounded-full font-semibold hover:bg-[#c06b4a]">Follow us</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-stone-800 text-stone-200 pt-16 pb-8">
+    <div class="container mx-auto px-4 grid md:grid-cols-4 gap-8">
+      <div>
+        <h3 class="text-2xl font-bold display-font text-white mb-4">Yoga Essence</h3>
+        <p class="text-sm">Trikuta nagar, Jammu. Your sanctuary for Ashtanga, prenatal & postnatal yoga.</p>
+      </div>
+      <div>
+        <h4 class="font-semibold text-white mb-3">Explore</h4>
+        <ul class="space-y-2 text-sm">
+          <li><a href="#classes" class="hover:text-[#d97c5a]">Classes</a></li>
+          <li><a href="#instructors" class="hover:text-[#d97c5a]">Instructors</a></li>
+          <li><a href="#pricing" class="hover:text-[#d97c5a]">Pricing</a></li>
+          <li><a href="#about" class="hover:text-[#d97c5a]">About</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="font-semibold text-white mb-3">Contact</h4>
+        <p class="text-sm">Hno. 84 sec-1 Trikuta nagar, near SBI bank, Jammu 180020</p>
+        <p class="text-sm mt-2">📞 <a href="tel:+917006647404" class="hover:text-[#d97c5a]">+91 70066 47404</a></p>
+        <p class="text-sm">📧 <a href="mailto:hello@yogaessence.in" class="hover:text-[#d97c5a]">hello@yogaessence.in</a></p>
+      </div>
+      <div>
+        <h4 class="font-semibold text-white mb-3">Newsletter</h4>
+        <p class="text-sm mb-3">Get wellness tips & free guides</p>
+        <form class="flex flex-col gap-2">
+          <input type="email" placeholder="Your email" class="px-4 py-2 rounded-full text-stone-800">
+          <button class="bg-[#d97c5a] hover:bg-[#c06b4a] px-4 py-2 rounded-full font-semibold text-sm">Subscribe</button>
+        </form>
+      </div>
+    </div>
+    <div class="border-t border-stone-700 mt-12 pt-6 text-center text-xs text-stone-400">
+      © 2025 Yoga Essence. All rights reserved. | <a href="#" class="hover:text-white">Privacy</a> | <a href="#" class="hover:text-white">Terms</a>
+    </div>
+  </footer>
+
+  <!-- Back to top / mobile smoothness -->
+  <script>
+    // Simple mobile menu toggle
+    document.getElementById('menuBtn')?.addEventListener('click', function() {
+      const menu = document.getElementById('mobileMenu');
+      menu.classList.toggle('hidden');
+    });
+
+    // Intersection Observer for fade-in sections
+    const faders = document.querySelectorAll('.fade-in-section');
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+        }
+      });
+    }, { threshold: 0.1 });
+    faders.forEach(el => observer.observe(el));
+  </script>
+  <!-- Smooth anchor scrolling -->
+  <style>
+    html { scroll-behavior: smooth; }
+  </style>
+</body>
+</html>
